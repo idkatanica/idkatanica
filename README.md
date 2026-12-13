@@ -1,8 +1,8 @@
 <p>
 <a href="https://katanica.work">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v4-dark.svg">
-  <img alt="Katana, UX/UI & Digital Product Designer" src="assets/banner-v4-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-v5-dark.svg">
+  <img alt="Katana, UX/UI & Digital Product Designer" src="assets/banner-v5-light.svg">
 </picture>
 </a>
 </p>
