@@ -17,7 +17,7 @@ I design websites, app interfaces and logos that fit the business and solve a re
 </p>
 
 <p>
-<a href="https://katanica.work"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg">  <img alt="Portfolio" src="assets/site-light.svg"></picture></a>
+<a href="https://katanica.work"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/cta-portfolio-dark.svg">  <img alt="Portfolio" src="assets/cta-portfolio-light.svg"></picture></a>
 <a href="https://katanica.work/#brief"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/brief-dark.svg">  <img alt="Start a project" src="assets/brief-light.svg"></picture></a>
 <a href="https://t.me/idkatana"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/social-telegram-dark.svg">  <img alt="Telegram" src="assets/social-telegram-light.svg"></picture></a>
 <a href="mailto:idkatanica@gmail.com"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/social-gmail-dark.svg">  <img alt="Email" src="assets/social-gmail-light.svg"></picture></a>
