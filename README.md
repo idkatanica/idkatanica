@@ -1,9 +1,11 @@
+<p>
 <a href="https://katanica.work">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img alt="Katana, UX/UI & Digital Product Designer" src="assets/banner-light.svg">
 </picture>
 </a>
+</p>
 
 I design websites, app interfaces and logos that fit the business and solve a real task. Everything is built as a system that scales, and every file is ready for development.
 
