@@ -20,7 +20,7 @@ I design websites, app interfaces and logos that fit the business and solve a re
 <a href="https://katanica.work"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.svg">  <img alt="Portfolio" src="assets/site-light.svg"></picture></a>
 <a href="https://katanica.work/#brief"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/brief-dark.svg">  <img alt="Start a project" src="assets/brief-light.svg"></picture></a>
 <a href="https://t.me/idkatana"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-telegram-dark.svg">  <img alt="Telegram" src="assets/icon-telegram-light.svg"></picture></a>
-<a href="mailto:idkatanica@gmail.com"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-mail-dark.svg">  <img alt="Email" src="assets/icon-mail-light.svg"></picture></a>
+<a href="mailto:idkatanica@gmail.com"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-gmail-dark.svg">  <img alt="Email" src="assets/icon-gmail-light.svg"></picture></a>
 <a href="https://x.com/idkatanica"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-x-dark.svg">  <img alt="X" src="assets/icon-x-light.svg"></picture></a>
 <a href="https://www.threads.com/@idkatanica"><picture>  <source media="(prefers-color-scheme: dark)" srcset="assets/icon-threads-dark.svg">  <img alt="Threads" src="assets/icon-threads-light.svg"></picture></a>
 </p>
